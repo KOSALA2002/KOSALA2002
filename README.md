@@ -1,25 +1,30 @@
 # Hi, I'm Kosala! 👋
 
-## About Me
+### About Me
 - ICT Undergraduate at Rajarata University of Sri Lanka.
-- Interested in Software Engineering and Quality Assurance.
-- Passionate about learning new technologies and developing software solutions.
+- Interested in Software Development and Technology.
+- Passionate about learning new technologies and building practical applications.
 
-## My Projects
+### My Projects
 
-### 1. Credential Theft Detection System
-Group Academic Project
+**1. Study Break Timer App**
+- Group project.
+- Developed using Android Studio, Java and SQLite.
+- Designed to help users manage study sessions and breaks.
 
-An Explainable ML System for Predicting Credential Theft.
+**2. Credential Theft Detection System**
+- Group Academic Project.
+- Explainable ML System for Predicting Credential Theft.
+- Focused on identifying suspicious login activities and login risk factors.
 
-[View Project](https://github.com/irushi123/codecraft-credential-theft-detection)
-
-### 2. Book Recommendation Diary
-Academic Project
-
-## Technical Skills
+### Technical Skills
 - Java
 - C++
 - Python
 - SQL
+- Android Studio
 - Git & GitHub
+- SQLite
+
+### Connect with Me
+- GitHub: https://github.com/KOSALA2002
