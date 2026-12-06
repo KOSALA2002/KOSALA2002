@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kosala! 👋
 
-<!--
-**KOSALA2002/KOSALA2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- ICT Undergraduate at Rajarata University of Sri Lanka.
+- Interested in Software Engineering and Quality Assurance.
+- Passionate about learning new technologies and developing software solutions.
 
-Here are some ideas to get you started:
+## My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 1. Credential Theft Detection System
+Group Academic Project
+
+An Explainable ML System for Predicting Credential Theft.
+
+[View Project](https://github.com/irushi123/codecraft-credential-theft-detection)
+
+### 2. Book Recommendation Diary
+Academic Project
+
+## Technical Skills
+- Java
+- C++
+- Python
+- SQL
+- Git & GitHub
